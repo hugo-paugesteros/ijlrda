@@ -34,23 +34,26 @@ plugins:
 extra:
   representatives:
     [
-      { name: "Sami Azzaz", email: "sami.azzaz@dalembert.upmc.fr", room: 512 },
       {
-        name: "Lucie Jean-Labadye",
-        email: "lucie.jean-labadye@dalembert.upmc.fr",
-        room: 311,
+        name: "Giulia Comand",
+        email: "giulia.comand@dalembert.upmc.fr",
+        room: "55-65/416",
       },
       {
-        name: "Emanuele Tamburini",
-        email: "emanuele.tamburini@sorbonne-universite.fr",
-        room: 418,
+        name: "Alejandro Montoya Santamaria",
+        email: "alejandro.montoya@dalembert.upmc.fr",
+        room: "55-65/313",
       },
       {
-        name: "Elettra Figa-Talamanca",
-        email: "elettra.figa-talamanca@dalembert.upmc.fr",
-        room: 306,
+        name: "Sara Lachat",
+        email: "sara.lachat@dalembert.upmc.fr",
+        room: "55-65/407",
       },
-      { name: "Zichen Li", email: "zichen.li@dalembert.upmc.fr", room: 418 },
+      {
+        name: "Augustin Schmitt",
+        email: "augustin.schmitt@dalembert.upmc.fr",
+        room: "55-65/313 & Saint-Cyr building 8, office 7",
+      },
     ]
   it_team: {}
   administrators:
