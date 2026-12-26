@@ -114,6 +114,7 @@ nav:
       - "SSH": guide/ssh.md
       - "Printers": guide/printers.md
       - "Web Services": guide/webservices.md
+      - "Backups": guide/backups.md
       - "Transportation": guide/transports.md
       - "CROUS (Dining)": guide/crous.md
       - "Doctoral missions": guide/missions.md
