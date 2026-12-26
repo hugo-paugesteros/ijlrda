@@ -1,0 +1,1421 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../webservices/">
+      
+      
+        <link rel="next" href="../transports/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="https://lam-ijlra.github.io/ijlra_cheat_sheets/img/logo.jpg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Backups - ∂'Alembert</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#backups" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="∂&#39;Alembert" class="md-header__button md-logo" aria-label="∂'Alembert" data-md-component="logo">
+      
+  <img src="https://lam-ijlra.github.io/ijlra_cheat_sheets/img/logo.jpg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ∂'Alembert
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Backups
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="∂&#39;Alembert" class="md-nav__button md-logo" aria-label="∂'Alembert" data-md-component="logo">
+      
+  <img src="https://lam-ijlra.github.io/ijlra_cheat_sheets/img/logo.jpg" alt="logo">
+
+    </a>
+    ∂'Alembert
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guide
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1" id="__nav_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../before/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before You Arrive
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../upon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upon Arrival
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../accounts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accounts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../email/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Email Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../internet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Internet Access
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contacts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contacts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../administrators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administrators
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../room/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Room Booking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ssh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SSH
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../printers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Printers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../webservices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Backups
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Backups
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#two-kinds-of-backups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two kinds of backups
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#backing-up-your-zotero-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backing up your Zotero library
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#backing-up-your-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backing up your files
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Backing up your files">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#first-option-using-kopia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        First option: using Kopia
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#second-option-using-rclone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Second option: using rclone
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transportation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../crous/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CROUS (Dining)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../missions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Doctoral missions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#two-kinds-of-backups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two kinds of backups
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#backing-up-your-zotero-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backing up your Zotero library
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#backing-up-your-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backing up your files
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Backing up your files">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#first-option-using-kopia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        First option: using Kopia
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#second-option-using-rclone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Second option: using rclone
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="backups">Backups</h1>
+<p>As a lab member, you have access to (at least) two cloud platforms:</p>
+<ul>
+<li><a href="https://dropsu.sorbonne-universite.fr/">DropSU</a>: managed by the university, 100 GB of storage</li>
+<li><a href="https://nextcloud.dalembert.upmc.fr/">d'Alembert Nextcloud</a>: managed by the lab, 200 GB of storage</li>
+</ul>
+<p>Both use the same software (Nextcloud), so this guide works with either of them (or both, if you want a double backup!).</p>
+<h2 id="before-you-start">Before you start</h2>
+<p>Log in to <a href="https://dropsu.sorbonne-universite.fr/">DropSU</a> or <a href="https://nextcloud.dalembert.upmc.fr/">d'Alembert Nextcloud</a> and note these three values. Wherever you see them in this guide, replace them, including the braces, with your own.</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Where to find it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code style="white-space: nowrap">{webdav_url}</code></td>
+<td><strong>Files</strong> → <strong>Files settings</strong> (bottom left) → <strong>WebDAV</strong></td>
+</tr>
+<tr>
+<td><code>{username}</code></td>
+<td>Shown when you create the app password (next line)</td>
+</tr>
+<tr>
+<td><code style="white-space: nowrap">{app_password}</code></td>
+<td>Your picture (top right) → <strong>Settings</strong> → <strong>Security</strong> → <strong>Devices &amp; sessions</strong> → enter a name → <strong>Create new app password</strong>. Save it right away: it is only shown once</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Why an app password?</p>
+<p>Your main password also opens your other university or lab services. An app password only opens Nextcloud, and you can revoke it at any time. If you change your main password, the app password stays the same, so you don't have to reconfigure everything.</p>
+</div>
+<h2 id="two-kinds-of-backups">Two kinds of backups</h2>
+<ul>
+<li>A <strong>mirror</strong> (or <em>sync</em>) is an online copy of your files as they are now. Each sync replaces the previous copy.</li>
+<li>A <strong>versioned backup</strong> keeps a history: each backup adds a <em>snapshot</em> of your files, and you can go back to any snapshot you have kept.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Mirror</th>
+<th>Versioned backup</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Your computer is lost or broken</td>
+<td>✅</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>You deleted or damaged a file, and notice after the next sync or backup</td>
+<td>❌ the online copy is changed too</td>
+<td>✅ restore an older snapshot</td>
+</tr>
+<tr>
+<td>You want last month's version of a file</td>
+<td>❌</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Online storage needed</td>
+<td>Same size as your files</td>
+<td>Usually more, depending on how much your files change</td>
+</tr>
+<tr>
+<td>Browse your files on the Nextcloud website</td>
+<td>✅ (rclone only)</td>
+<td>❌ you need the backup tool</td>
+</tr>
+<tr>
+<td>Tool in this guide</td>
+<td>Zotero file syncing, rclone</td>
+<td>Kopia</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Not sure which one to choose?</strong> For your own work (thesis, code, data), prefer a versioned backup. A mirror is fine for files that rarely change or that you could get back another way.</p>
+<h2 id="backing-up-your-zotero-library">Backing up your Zotero library</h2>
+<p>Zotero mainly stores two things:</p>
+<ul>
+<li>Metadata of each entry (authors, title, DOI, ...)</li>
+<li>The files attached to these entries (your full-text PDFs, for instance)</li>
+</ul>
+<p>With a free Zotero account, metadata is synced online without any storage limit, but attached files are limited to 300 MB. With a lot of PDFs, this fills up quickly.</p>
+<p>Fortunately, Zotero can store the attached files somewhere else: the metadata stays on zotero.org, and the files go to DropSU or d'Alembert Nextcloud. You configure this once, and your library looks exactly the same.</p>
+<p>In Zotero:</p>
+<ol>
+<li>Go to <strong>Edit</strong> → <strong>Settings</strong> → <strong>Account</strong> (on macOS: <strong>Zotero</strong> → <strong>Settings</strong> → <strong>Account</strong>) and log in to your Zotero account if needed.</li>
+<li>Under <strong>File Syncing</strong>, check <strong>Sync attachment files in My Library using</strong> and select <strong>WebDAV</strong>.</li>
+<li>
+<p>Fill in the fields that appear:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>URL</td>
+<td>select <code>https</code>, then paste <code>{webdav_url}</code> <strong>without</strong> the <code>https://</code> at the start</td>
+</tr>
+<tr>
+<td>Username</td>
+<td><code>{username}</code></td>
+</tr>
+<tr>
+<td>Password</td>
+<td><code>{app_password}</code></td>
+</tr>
+</tbody>
+</table>
+<p>Zotero adds <code>/zotero/</code> at the end of the URL by itself.</p>
+</li>
+<li>
+<p>Click <strong>Verify Server</strong>. If Zotero offers to create a <code>zotero</code> folder, accept. It should then say that file sync is successfully set up.</p>
+</li>
+</ol>
+<p>Zotero then syncs automatically. You can also force a sync with the button in the top-right corner.</p>
+<h2 id="backing-up-your-files">Backing up your files</h2>
+<p>Choose one of these options, depending on the <a href="#two-kinds-of-backups">kind of backup</a> you want:</p>
+<ul>
+<li><strong>Kopia</strong> for a versioned backup (recommended)</li>
+<li><strong>rclone</strong> for a mirror</li>
+</ul>
+<h3 id="first-option-using-kopia">First option: using Kopia</h3>
+<p><a href="https://kopia.io/">Kopia</a> takes regular <em>snapshots</em> of your folders, encrypts them and sends them to your cloud. We will use its graphical app, KopiaUI.</p>
+<p><strong>1. Install it.</strong> Download KopiaUI from the <a href="https://github.com/kopia/kopia/releases/latest">releases page</a>:</p>
+<ul>
+<li>Ubuntu: <code>kopia-ui_X.Y.Z_amd64.deb</code></li>
+<li>Windows: <code>KopiaUI-Setup-X.Y.Z.exe</code></li>
+<li>macOS: <code>KopiaUI-X.Y.Z.dmg</code></li>
+</ul>
+<p><strong>2. Create a folder for your backups.</strong> On the Nextcloud website, create an empty folder named <code>kopia</code>. Kopia won't create it for you. Once Kopia uses it, never edit or delete anything inside: this could break your backups.</p>
+<p><strong>3. Connect Kopia to your cloud</strong> (only once). Open KopiaUI, choose <strong>WebDAV Server</strong> in the <strong>Repository</strong> tab, and fill in:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WebDAV Server URL</td>
+<td><code>{webdav_url}/kopia</code></td>
+</tr>
+<tr>
+<td>Username</td>
+<td><code>{username}</code></td>
+</tr>
+<tr>
+<td>Password</td>
+<td><code>{app_password}</code></td>
+</tr>
+</tbody>
+</table>
+<p>Kopia then asks you to choose a <strong>repository password</strong>, which encrypts your backups.</p>
+<div class="admonition danger">
+<p class="admonition-title">Don't lose the repository password</p>
+<p>Without it, <strong>nobody can recover your backups</strong>, not even the IT team. Save it somewhere other than your computer, for example in an online password manager.</p>
+</div>
+<p><strong>4. Choose what to back up.</strong> In the <strong>Policies</strong> tab, enter the full path of the folder to back up, for example <code>/home/jane/Documents/thesis</code>, and click <strong>Set Policy</strong>. Set a <strong>Snapshot Frequency</strong>, for example every hour, then click <strong>Save Policy</strong>.</p>
+<p>To take a first snapshot right away, click <strong>Snapshot Now</strong> in the <strong>Snapshots</strong> tab.</p>
+<div class="admonition warning">
+<p class="admonition-title">Keep KopiaUI running</p>
+<p>Automatic snapshots only happen while KopiaUI is open. Right-click its icon in the system tray and enable <strong>Launch At Startup</strong>.</p>
+</div>
+<p><strong>Ignore some files</strong> (optional). Create a file named <code>.kopiaignore</code> in the folder you back up. It works like a <code>.gitignore</code>, and Kopia reads it automatically:</p>
+<div class="highlight"><pre><span></span><code>*.aux
+.venv/
+/data/raw/
+</code></pre></div>
+<p><strong>To get your files back</strong>, open the <strong>Snapshots</strong> tab, click your folder, then the snapshot you want. You can download a single file by clicking it, or use <strong>Restore</strong> to recover everything. Restore into a new folder, to avoid overwriting your current files.</p>
+<p>Try it once with one file, to make sure that it works.</p>
+<div class="admonition note">
+<p class="admonition-title">How far back can I go?</p>
+<p>Kopia keeps many recent snapshots and fewer old ones, to save space. By default, you can go back to:</p>
+<table>
+<thead>
+<tr>
+<th>Period</th>
+<th>What is kept</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Last 2 days</td>
+<td>one snapshot per hour</td>
+</tr>
+<tr>
+<td>Last week</td>
+<td>one per day</td>
+</tr>
+<tr>
+<td>Last month</td>
+<td>one per week</td>
+</tr>
+<tr>
+<td>Last 2 years</td>
+<td>one per month</td>
+</tr>
+<tr>
+<td>Last 3 years</td>
+<td>one per year</td>
+</tr>
+</tbody>
+</table>
+<p>The 10 most recent snapshots are always kept too. Of course, Kopia can only keep snapshots it has taken: with one snapshot a day, you won't have one per hour.</p>
+<p>You can change these numbers in the <strong>Policies</strong> tab.</p>
+</div>
+<h3 id="second-option-using-rclone">Second option: using rclone</h3>
+<p><code>rclone</code> copies a folder to your cloud, sending only what has changed. You set it up once, then run one command whenever you want to update the copy.</p>
+<p><strong>1. Install it.</strong> On Ubuntu, open a terminal and run:</p>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>rclone
+</code></pre></div>
+<p>For other systems, see the <a href="https://rclone.org/install/">installation page</a>.</p>
+<p><strong>2. Connect it to your cloud</strong> (only once):</p>
+<div class="highlight"><pre><span></span><code>rclone<span class="w"> </span>config<span class="w"> </span>create<span class="w"> </span><span class="o">{</span>name<span class="o">}</span><span class="w"> </span>webdav<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="nv">url</span><span class="o">={</span>webdav_url<span class="o">}</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="nv">vendor</span><span class="o">=</span>nextcloud<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="nv">user</span><span class="o">={</span>username<span class="o">}</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="nv">pass</span><span class="o">={</span>app_password<span class="o">}</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--obscure
+</code></pre></div>
+<p>On Windows, write it on a single line, without the <code>\</code>.</p>
+<p>Replace <code>{name}</code> with any name you like for this connection, without spaces (e.g. <code>dalembert</code>). Use the same name in the commands below.</p>
+<p>Check that it works. This should list your online folders:</p>
+<div class="highlight"><pre><span></span><code>rclone<span class="w"> </span>lsd<span class="w"> </span><span class="o">{</span>name<span class="o">}</span>:
+</code></pre></div>
+<p><strong>3. Back up your folder.</strong> Replace <code>{folder}</code> with the full path of the folder to back up, for example <code>/home/jane/Documents/thesis</code>:</p>
+<div class="highlight"><pre><span></span><code>rclone<span class="w"> </span>sync<span class="w"> </span><span class="s2">"{folder}"</span><span class="w"> </span><span class="o">{</span>name<span class="o">}</span>:backup<span class="w"> </span>-P
+</code></pre></div>
+<p>Your files are now in the <code>backup</code> folder of your cloud. Run this command again whenever you want to update them.</p>
+<div class="admonition warning">
+<p class="admonition-title">Use a dedicated folder</p>
+<p>Keep the <code>backup</code> folder for rclone only: anything in it that is not in <code>{folder}</code> will be deleted. To back up several folders, give each one its own name, such as <code>{name}:backup-data</code>.</p>
+</div>
+<p><strong>Ignore some files</strong> (optional). Like git with <code>.gitignore</code>, rclone can skip files you don't need to back up. Create a file named <code>.rcloneignore</code> in <code>{folder}</code>, with one pattern per line:</p>
+<div class="highlight"><pre><span></span><code># LaTeX temporary files
+*.aux
+*.log
+
+# Python environments, wherever they are
+.venv/
+__pycache__/
+
+# Only the data/raw folder at the root of {folder}
+/data/raw/
+</code></pre></div>
+<p>Then add <code>--exclude-from</code> to your command:</p>
+<div class="highlight"><pre><span></span><code>rclone<span class="w"> </span>sync<span class="w"> </span><span class="s2">"{folder}"</span><span class="w"> </span><span class="o">{</span>name<span class="o">}</span>:backup<span class="w"> </span>-P<span class="w"> </span>--exclude-from<span class="w"> </span><span class="s2">"{folder}/.rcloneignore"</span>
+</code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Not exactly a <code>.gitignore</code></p>
+<ul>
+<li>Folders <strong>must</strong> end with <code>/</code>: <code>build/</code> ignores the folder, <code>build</code> does not.</li>
+<li>Exceptions starting with <code>!</code> don't work.</li>
+<li>rclone doesn't read this file by itself, so don't forget <code>--exclude-from</code>.</li>
+</ul>
+<p>Add <code>--dry-run</code> to the command to check what would be copied, without changing anything.</p>
+</div>
+<p><strong>To get your files back</strong>, download the <code>backup</code> folder from the Nextcloud website.</p>
+<h2 id="references">References</h2>
+<p>This guide only covers the basics. To go further, see the official documentation:</p>
+<ul>
+<li><strong>Nextcloud</strong>: <a href="https://docs.nextcloud.com/server/latest/user_manual/en/files/access_webdav.html">accessing your files using WebDAV</a>, including from your file manager on Linux, macOS and Windows</li>
+<li><strong>Zotero</strong>: <a href="https://www.zotero.org/support/sync">data and file syncing</a></li>
+<li><strong>Kopia</strong>: <a href="https://kopia.io/docs/getting-started/">getting started</a>, <a href="https://kopia.io/docs/advanced/kopiaignore/">ignoring files</a> and <a href="https://kopia.io/docs/">full documentation</a></li>
+<li><strong>rclone</strong>: <a href="https://rclone.org/webdav/">WebDAV setup</a>, <a href="https://rclone.org/filtering/">ignoring files</a> and <a href="https://rclone.org/docs/">full documentation</a></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../webservices/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Web Services">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Web Services
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../transports/" class="md-footer__link md-footer__link--next" aria-label="Next: Transportation">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Transportation
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.indexes", "navigation.footer"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>
